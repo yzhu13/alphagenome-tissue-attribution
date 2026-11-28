@@ -180,8 +180,10 @@ def build_release():
     for f in sorted(os.listdir(os.path.join(NEW, "figures_v2"))):
         add(f"figures_v2/{f}")
 
-    for f in os.listdir(TEMPLATE):
-        copy(os.path.join(TEMPLATE, f), os.path.join(REL, f))
+    for root, dirs, files in os.walk(TEMPLATE):  # README, CITATION, .gitignore, .github/workflows, ...
+        for f in files:
+            src = os.path.join(root, f)
+            copy(src, os.path.join(REL, os.path.relpath(src, TEMPLATE)))
     for name, text in [("LICENSE", LICENSE), ("ALPHAGENOME_OUTPUT_TERMS_NOTICE.txt", AG_NOTICE)]:
         with open(os.path.join(REL, name), "w", encoding="utf-8") as fh:
             fh.write(text)
@@ -198,7 +200,7 @@ def scan_and_manifest():
             rows.append({"path": rel, "bytes": len(b), "sha256": hashlib.sha256(b).hexdigest()})
             if "peaks.bed" in f:
                 flagged.append((rel, "ATAC peak file"))
-            if f.rsplit(".", 1)[-1] in {"py", "md", "txt", "csv", "json", "cff", "svg"} or f.startswith("."):
+            if f.rsplit(".", 1)[-1] in {"py", "md", "txt", "csv", "json", "cff", "svg", "yml", "toml"} or f.startswith("."):
                 text = b.decode("utf-8", "ignore")
                 for pat, what in [(SECRET, "secret"), (LOCAL_PATH, "local path")]:
                     hit = pat.search(text)
