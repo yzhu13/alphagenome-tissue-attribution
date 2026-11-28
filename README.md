@@ -26,7 +26,8 @@ the checks of the paper's Box 2 on your own scores.
 
 The per-variant score tables (AlphaGenome scores for 9,782 variants × 6 scorers, the matched-null and
 immune-disease score tables, and the Enformer predictions) are too large for GitHub and are deposited on
-Zenodo (DOI added on publication).
+Zenodo, [doi:10.5281/zenodo.24630042](https://doi.org/10.5281/zenodo.24630042) (the DOI is reserved and
+resolves once the record is published).
 
 ## Pipeline
 
@@ -69,8 +70,8 @@ python scripts/run_pipeline.py analysis figures audit # every analysis, figure a
 python scripts/run_pipeline.py all --with-api         # everything, including the AlphaGenome and Enformer scoring
 ```
 
-The `analysis` and `figures` stages start from the per-variant score tables. Download them from Zenodo
-and unpack them at the repository root; they fill `data/full_rescoring/parts/`,
+The `analysis` and `figures` stages start from the per-variant score tables. Download `score_tables.zip`
+from [Zenodo](https://doi.org/10.5281/zenodo.24630042) and unpack it at the repository root; it fills `data/full_rescoring/parts/`,
 `data/null_matched_scoring/parts/`, `data/immune_scoring/parts/`, `data/metabolic_batch_scoring/parts/`
 and `data/enformer/scores/`. Rerun the
 `scores` stage only to rescore from scratch.
