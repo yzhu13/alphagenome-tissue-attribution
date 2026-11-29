@@ -1,9 +1,8 @@
-# When every disease points to the eye
+# Correcting assay-composition bias in AlphaGenome-based tissue attribution
 
 [![tests](https://github.com/yzhu13/alphagenome-tissue-attribution/actions/workflows/tests.yml/badge.svg)](https://github.com/yzhu13/alphagenome-tissue-attribution/actions/workflows/tests.yml)
 
-Code and data for *When every disease points to the eye: assay-composition artifacts in AlphaGenome-based
-tissue attribution* (Zhu Y, Vrathasha V, Bradford Y, *et al.*, O'Brien JM, Setia-Verma S).
+Code and data for *Correcting assay-composition bias in AlphaGenome-based tissue attribution of GWAS variants* (Zhu Y, Vrathasha V, Moksha L, *et al.*, O'Brien JM, Setia-Verma S).
 
 Sequence-to-function models such as AlphaGenome predict a variant's effect on thousands of tracks from
 hundreds of biosamples, and averaging those predictions by tissue is a tempting way to ask where GWAS

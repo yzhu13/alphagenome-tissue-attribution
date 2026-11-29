@@ -1,7 +1,7 @@
 # tissue_attribution
 
 Safe tissue attribution for variant-effect scores from sequence-to-function models such as
-AlphaGenome. It implements the six checks in Box 2 of *When every disease points to the eye: assay-composition artifacts in AlphaGenome-based tissue attribution* (Zhu et al., in preparation).
+AlphaGenome. It implements the six checks in Box 2 of *Correcting assay-composition bias in AlphaGenome-based tissue attribution of GWAS variants* (Zhu et al., in preparation).
 
 **Why.** Averaging raw scores over each tissue's tracks produced a false "eye hub" in our own study:
 the eye ranked first for eye, kidney, metabolic and immune disease loci, and for random variants,

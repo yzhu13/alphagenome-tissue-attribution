@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code or the checklist, please cite the paper."
-title: "When every disease points to the eye: assay-composition artifacts in AlphaGenome-based tissue attribution (code and data)"
+title: "Correcting assay-composition bias in AlphaGenome-based tissue attribution of GWAS variants (code and data)"
 type: software
 license: MIT
 authors:
